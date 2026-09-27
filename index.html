@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seif Ayman Afifi — Data Engineer Portfolio">
+  <title>Seif Ayman Afifi | Data Engineer</title>
+  <style>
+    :root{
+      --bg:#080b12; --panel:#101520; --panel2:#0c111b; --text:#f4f7fb;
+      --muted:#9ba7b8; --line:#202a3a; --accent:#65d7ff; --accent2:#8b7cff;
+      --max:1120px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:radial-gradient(circle at 80% 0%,rgba(101,215,255,.08),transparent 30%),
+                 radial-gradient(circle at 10% 30%,rgba(139,124,255,.06),transparent 28%),var(--bg);
+      color:var(--text);line-height:1.65;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max);margin:auto;padding:0 24px}
+    nav{
+      position:fixed;top:0;left:0;right:0;z-index:20;
+      background:rgba(8,11,18,.78);backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    nav .inner{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;letter-spacing:-.5px}.logo span{color:var(--accent)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}
+    .navlinks a:hover{color:var(--text)}
+    .hero{min-height:92vh;display:flex;align-items:center;padding-top:100px}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--accent);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1.5px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 18px var(--accent)}
+    h1{font-size:clamp(46px,7vw,82px);line-height:.98;letter-spacing:-4px;margin:18px 0}
+    h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:650px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700;font-size:14px;transition:.2s}
+    .btn.primary{background:var(--text);color:#090c12;border-color:var(--text)}
+    .btn:hover{transform:translateY(-2px)}
+    .terminal{
+      background:linear-gradient(145deg,#121927,#0b1019);border:1px solid var(--line);
+      border-radius:18px;padding:20px;box-shadow:0 25px 80px rgba(0,0,0,.35)
+    }
+    .terminal-top{display:flex;gap:7px;margin-bottom:20px}.terminal-top i{width:9px;height:9px;border-radius:50%;background:#475164}
+    .code{font:14px/1.9 "SFMono-Regular",Consolas,monospace;color:#cbd5e1}
+    .code .key{color:#65d7ff}.code .str{color:#b9e68c}.code .fn{color:#c3a7ff}
+    section{padding:100px 0}
+    .section-head{margin-bottom:38px}
+    .kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+    h2{font-size:38px;letter-spacing:-1.5px;margin-top:6px}
+    .section-head p{color:var(--muted);max-width:680px;margin-top:8px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .card{background:rgba(16,21,32,.75);border:1px solid var(--line);border-radius:16px;padding:26px}
+    .card p{color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .stat{padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
+    .stat strong{display:block;font-size:27px}.stat span{color:var(--muted);font-size:13px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .skill{padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
+    .skill h3{font-size:15px;margin-bottom:10px}.skill p{color:var(--muted);font-size:13px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{position:relative;overflow:hidden;min-height:300px}
+    .project:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(101,215,255,.07),transparent 45%,rgba(139,124,255,.06));pointer-events:none}
+    .project>*{position:relative}
+    .project-num{font:12px monospace;color:var(--accent)}
+    .project h3{font-size:24px;margin:16px 0 8px}
+    .project p{color:var(--muted);font-size:14px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}
+    .tag{font:12px monospace;padding:5px 8px;border:1px solid #2a3446;border-radius:7px;color:#cbd5e1}
+    .timeline{border-left:1px solid var(--line);padding-left:26px;display:grid;gap:28px}
+    .timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-32px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+    .timeline h3{font-size:18px}.timeline .meta{color:var(--accent);font-size:13px;margin:3px 0 7px}.timeline p{color:var(--muted);font-size:14px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact a{display:block;padding:17px 19px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}
+    .contact a:hover{border-color:#3c4a62}
+    footer{padding:30px 0 45px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    @media(max-width:850px){
+      .navlinks{display:none}.hero-grid,.about,.contact{grid-template-columns:1fr}
+      .skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}
+      h1{letter-spacing:-2.5px}
+    }
+    @media(max-width:520px){
+      .container{padding:0 17px}.hero{min-height:auto;padding:130px 0 70px}
+      section{padding:70px 0}.skills{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+      h2{font-size:31px}
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="container inner">
+    <a class="logo" href="#top">SEIF<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow"><i class="dot"></i> Data Engineering</div>
+      <h1>Building data<br><span>pipelines that scale.</span></h1>
+      <p>
+        I'm Seif Ayman Afifi, a Computer Science student focused on Data Engineering.
+        I build end-to-end data workflows using Python, SQL, PostgreSQL, ETL/ELT,
+        data warehousing and modern data processing tools.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="mailto:seifayman2099@gmail.com">Contact me</a>
+        <a class="btn" href="Seif_Ayman_Afifi_Data_Engineer_CV.pdf">Download CV</a>
+      </div>
+    </div>
+    <div class="terminal">
+      <div class="terminal-top"><i></i><i></i><i></i></div>
+      <div class="code">
+        <div><span class="key">engineer</span> = {</div>
+        <div>&nbsp;&nbsp;<span class="key">"name"</span>: <span class="str">"Seif Ayman Afifi"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">"role"</span>: <span class="str">"Data Engineer"</span>,</div>
+        <div>&nbsp;&nbsp;<span class="key">"stack"</span>: [</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Python"</span>, <span class="str">"SQL"</span>,</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"PostgreSQL"</span>, <span class="str">"PySpark"</span>,</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Snowflake"</span></div>
+        <div>&nbsp;&nbsp;],</div>
+        <div>&nbsp;&nbsp;<span class="key">"focus"</span>: <span class="str">"End-to-End Pipelines"</span></div>
+        <div>}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+<div class="container">
+  <div class="section-head"><div class="kicker">01 — About</div><h2>Engineering the journey of data.</h2>
+  <p>From raw data collection to structured storage and transformation, I focus on building reliable foundations for downstream analytics and data products.</p></div>
+  <div class="about">
+    <div class="card"><p>
+      I am a Computer Science student at Zagazig National University, expected to graduate in 2027.
+      My current focus is Data Engineering, with practical work across data ingestion, profiling,
+      cleaning, transformation, databases, ETL/ELT and data warehouse concepts.
+    </p></div>
+    <div class="stats">
+      <div class="stat"><strong>2027</strong><span>Expected graduation</span></div>
+      <div class="stat"><strong>2.8</strong><span>Current GPA / 4.0</span></div>
+      <div class="stat"><strong>Python</strong><span>Core engineering language</span></div>
+      <div class="stat"><strong>PostgreSQL</strong><span>Primary relational database</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+  <div class="section-head"><div class="kicker">02 — Stack</div><h2>Tools I work with.</h2>
+  <p>A practical stack for building, transforming, storing and processing data.</p></div>
+  <div class="skills">
+    <div class="skill"><h3>Programming</h3><p>Python<br>Pandas<br>NumPy</p></div>
+    <div class="skill"><h3>Databases</h3><p>PostgreSQL<br>SQL<br>Relational databases</p></div>
+    <div class="skill"><h3>Data Engineering</h3><p>ETL / ELT<br>Data ingestion<br>Data cleaning<br>Data warehousing</p></div>
+    <div class="skill"><h3>Data Platforms</h3><p>PySpark<br>Snowflake<br>Data processing</p></div>
+  </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+  <div class="section-head"><div class="kicker">03 — Projects</div><h2>Selected work.</h2>
+  <p>Hands-on projects built around real Data Engineering workflows and the complete lifecycle of data.</p></div>
+  <div class="projects">
+    <article class="card project">
+      <div class="project-num">PROJECT 01</div>
+      <h3>EV Charging Data Engineering</h3>
+      <p>
+        An end-to-end Data Engineering project focused on EV charging datasets.
+        The workflow covers data collection and ingestion, database loading,
+        profiling, cleaning, transformation, processing and data warehousing.
+      </p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">ETL/ELT</span><span class="tag">PySpark</span><span class="tag">Data Warehouse</span></div>
+    </article>
+    <article class="card project">
+      <div class="project-num">PROJECT 02</div>
+      <h3>End-to-End Data Pipelines</h3>
+      <p>
+        A collection of Data Engineering projects covering raw-data ingestion,
+        processing, transformation and structured storage using Python and SQL.
+      </p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">ETL</span><span class="tag">ELT</span></div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section id="journey">
+<div class="container">
+  <div class="section-head"><div class="kicker">04 — Journey</div><h2>Education & learning.</h2></div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>Zagazig National University</h3><div class="meta">B.Sc. Computer Science · Expected 2027</div>
+      <p>Computer Science student with a focused path toward Data Engineering.</p>
+    </div>
+    <div class="timeline-item">
+      <h3>DataCamp</h3><div class="meta">Data Engineering Track</div>
+      <p>Associate Data Engineer in Python, Intermediate SQL, Intermediate Python and practical Data Engineering training.</p>
+    </div>
+    <div class="timeline-item">
+      <h3>DEPI — Digital Egypt Pioneers Initiative</h3><div class="meta">Data Engineering Training</div>
+      <p>Professional training focused on developing Data Engineering skills.</p>
+    </div>
+    <div class="timeline-item">
+      <h3>Udemy</h3><div class="meta">PostgreSQL Bootcamp — From Zero to Hero</div>
+      <p>PostgreSQL, SQL querying, database operations and relational database concepts.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <div class="section-head"><div class="kicker">05 — Contact</div><h2>Let's connect.</h2>
+  <p>Open to Data Engineering internships, trainee opportunities and technical collaboration.</p></div>
+  <div class="contact">
+    <a href="mailto:seifayman2099@gmail.com"><strong>Email</strong><br><span style="color:#9ba7b8">seifayman2099@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/seif-ayman-a203002a3" target="_blank"><strong>LinkedIn</strong><br><span style="color:#9ba7b8">seif-ayman-a203002a3</span></a>
+    <a href="tel:01103735153"><strong>Phone</strong><br><span style="color:#9ba7b8">01103735153</span></a>
+    <a href="mailto:seifayman2099@gmail.com?subject=Data%20Engineering%20Opportunity"><strong>Opportunities</strong><br><span style="color:#9ba7b8">Internships · Junior roles · Collaboration</span></a>
+  </div>
+</div>
+</section>
+</main>
+
+<footer><div class="container">© 2026 Seif Ayman Afifi. Built with a Data Engineering mindset.</div></footer>
+</body>
+</html>
