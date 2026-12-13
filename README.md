@@ -1,24 +1,28 @@
-# Seif Ayman Afifi — Data Engineer Portfolio
+# Seif Ayman Afifi — Data Engineering Portfolio
 
-Personal portfolio website for **Seif Ayman Afifi**, a Data Engineer based in Cairo, Egypt.
+Personal portfolio website for **Seif Ayman Afifi**, a Computer Science student at Zagazig National University (expected 2027) focused on Data Engineering.
 
 **Live site:** https://seifayman2099.github.io/Portfolio/
 
 ## Overview
 
-This is a responsive, single-page portfolio showcasing my data engineering work, technical skills, and services. It focuses on building reliable data pipelines and turning raw data into analysis-ready insights with Python, SQL, and modern BI tools.
+This is a responsive, single-page portfolio presenting my Data Engineering focus, technical stack, selected work, and learning journey. I build end-to-end data workflows covering ingestion, profiling, cleaning, transformation, databases, ETL/ELT, and data warehousing.
 
-## What I do
+## Selected work
 
-- Data pipeline development and ETL/ELT automation
-- Database and data warehouse design
-- Data cleaning and preparation
-- BI dashboards and reporting
-- API integration and web scraping
+- **EV Charging Data Engineering** — an end-to-end project covering data collection and ingestion, database loading, profiling, cleaning, transformation, processing, and data warehousing with Python, PostgreSQL, ETL/ELT, PySpark, and data warehouse concepts.
+- **End-to-End Data Pipelines** — hands-on pipeline work covering raw-data ingestion, processing, transformation, and structured storage with Python and SQL.
 
-## Core tools
+## Core stack
 
-Python · SQL · PostgreSQL · Apache Airflow · dbt · Power BI · Tableau · Docker · Git & GitHub
+Python · Pandas · NumPy · SQL · PostgreSQL · ETL/ELT · PySpark · Snowflake
+
+## Learning journey
+
+- Zagazig National University — B.Sc. Computer Science, expected 2027
+- DataCamp — Data Engineering Track
+- DEPI (Digital Egypt Pioneers Initiative) — Data Engineering Training
+- Udemy — PostgreSQL Bootcamp
 
 ## Tech stack
 
@@ -41,6 +45,7 @@ Then open http://localhost:8000 in your browser. You can also open `index.html` 
 
 ```text
 .
+├── .gitignore
 ├── index.html
 ├── Seif_Ayman_Afifi_Data_Engineer_CV.pdf
 └── README.md
@@ -48,9 +53,11 @@ Then open http://localhost:8000 in your browser. You can also open `index.html` 
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/seif-ayman-afifi-5a26b133a
+- LinkedIn: https://www.linkedin.com/in/seif-ayman-a203002a3
 - GitHub: https://github.com/seifayman2099
 - Email: seifayman2099@gmail.com
+
+Open to Data Engineering internships, trainee opportunities, junior roles, and technical collaboration.
 
 ## License
 
