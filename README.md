@@ -10,12 +10,12 @@ This is a responsive, single-page portfolio presenting my Data Engineering focus
 
 ## Selected work
 
-- **EV Charging Data Engineering** — an end-to-end project covering data collection and ingestion, database loading, profiling, cleaning, transformation, processing, and data warehousing with Python, PostgreSQL, ETL/ELT, PySpark, and data warehouse concepts.
+- **EV Charging Data Engineering** — an end-to-end project built on a Microsoft Fabric Lakehouse, ingesting multiple EV charging datasets, profiling and cleaning them with PySpark, modelling a star schema with SCD Type 2, and delivering one end-to-end pipeline for analysis and reporting. Stack: Microsoft Fabric, Lakehouse, PySpark, Star Schema, SCD Type 2.
 - **End-to-End Data Pipelines** — hands-on pipeline work covering raw-data ingestion, processing, transformation, and structured storage with Python and SQL.
 
 ## Core stack
 
-Python · Pandas · NumPy · SQL · PostgreSQL · ETL/ELT · PySpark · Snowflake
+Python · Pandas · NumPy · SQL · PostgreSQL · ETL/ELT · PySpark · Microsoft Fabric
 
 ## Learning journey
 
